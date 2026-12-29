@@ -173,7 +173,7 @@ svg.innerHTML='<defs><filter id="a11y-filter-deuteranopia"><feColorMatrix type="
 document.body.appendChild(svg);
 function apply(){var r=document.documentElement;r.classList.toggle('a11y-dark',prefs.dark);r.classList.toggle('a11y-dyslexia',prefs.dyslexia);r.classList.toggle('a11y-reduced-motion',prefs.reducedMotion);r.classList.toggle('a11y-reading-focus',prefs.readingFocus);r.classList.remove('a11y-cvd-deuteranopia','a11y-cvd-protanopia','a11y-cvd-tritanopia');if(prefs.cvd!=='none')r.classList.add('a11y-cvd-'+prefs.cvd);r.style.fontSize=prefs.fontScale===100?'':prefs.fontScale+'%'}
 apply();
-var btn=el('button','a11y-fab','♿ Acessibilidade · 🇧🇷 PT');btn.type='button';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','a11y-panel');btn.setAttribute('aria-label','Abrir painel de acessibilidade e idioma português');document.body.appendChild(btn);
+var btn=el('button','a11y-fab','Acessibilidade');btn.type='button';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','a11y-panel');btn.setAttribute('aria-label','Abrir painel de acessibilidade');document.body.appendChild(btn);
 var panel=el('aside','a11y-panel');panel.id='a11y-panel';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Configurações de acessibilidade');panel.hidden=true;
 var head=el('div','a11y-head');head.appendChild(el('h2','','Acessibilidade'));var close=el('button','','Fechar');close.type='button';head.appendChild(close);panel.appendChild(head);
 var status=el('p','a11y-status','');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
