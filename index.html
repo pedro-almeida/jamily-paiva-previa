@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jamily Paiva · Arquitetura</title>
+<meta name="description" content="Prévia interna de portfólio de Jamily Paiva, arquitetura em Juazeiro do Norte, Cariri, Ceará.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--areia:#f1ede4;--grafite:#1e1d1b;--suave:#5c5852;--linha:#ddd6c8}
+*{box-sizing:border-box;margin:0}
+body{background:var(--areia);color:var(--grafite);font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55}
+main{max-width:1440px;margin:0 auto;padding:0 80px;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:28px 0 18px;border-bottom:1px solid var(--linha);font-size:13px}
+header .nome{font-weight:500}
+header .local{color:var(--suave);margin-left:14px;font-size:12px}
+nav{display:flex;gap:28px}
+nav a{color:var(--grafite);text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+section{position:relative;padding:90px 0 30px}
+.traco{position:absolute;pointer-events:none;mix-blend-mode:multiply;opacity:.34;z-index:0;-webkit-mask-image:radial-gradient(ellipse at center,#000 45%,transparent 78%);mask-image:radial-gradient(ellipse at center,#000 45%,transparent 78%)}
+section>*:not(.traco){position:relative;z-index:1}
+.abertura{display:grid;grid-template-columns:466fr 790fr;gap:24px;align-items:start;padding-top:70px}
+.abertura .traco{width:900px;left:-220px;top:60px;opacity:.38}
+h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:52px;line-height:1.12;max-width:12ch}
+.abertura p{margin-top:28px;max-width:34ch}
+.atendimento{margin-top:36px;padding-top:18px;border-top:1px solid var(--linha);font-size:13px}
+figure img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{font-size:12px;color:var(--suave);margin-top:8px}
+.abertura figure img{aspect-ratio:790/760;object-position:center 30%}
+h2{font-size:20px;font-weight:500;margin-bottom:40px}
+.sub{color:var(--suave);margin:-28px 0 40px}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.dupla img{aspect-ratio:4/3}
+.ampla{margin-top:48px}
+.ampla img{aspect-ratio:1280/480}
+.aurea{display:grid;grid-template-columns:790fr 466fr;gap:24px;margin-top:48px}
+.aurea img{aspect-ratio:790/471}
+.aurea figure:last-child img{aspect-ratio:466/471}
+#projetos .traco{width:760px;right:-260px;top:52%}
+#andamento .traco{width:980px;left:-180px;bottom:-60px;opacity:.30}
+#sobre .traco-igreja{width:820px;right:-160px;top:-40px}
+#sobre .traco-terracota{width:640px;right:40px;bottom:-80px;opacity:.40}
+.sobre{display:grid;grid-template-columns:466fr 790fr;gap:64px;align-items:start}
+.sobre figure img{aspect-ratio:466/622;object-position:center 25%}
+.sobre h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:36px}
+.sobre .cargo{color:var(--suave);margin:4px 0 24px}
+.sobre p{max-width:52ch}
+footer{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--linha);padding:24px 0 40px;margin-top:90px;font-size:12px;color:var(--suave)}
+@media(max-width:760px){
+ main{padding:0 20px}
+ header{flex-wrap:wrap}
+ header .local{display:block;margin:2px 0 0}
+ nav{width:100%;gap:22px;padding-top:10px;border-top:1px solid var(--linha)}
+ section{padding:56px 0 10px}
+ .abertura,.dupla,.aurea,.sobre{grid-template-columns:1fr;gap:28px}
+ h1{font-size:40px}
+ .abertura figure img{aspect-ratio:350/440}
+ .ampla img,.aurea img,.aurea figure:last-child img{aspect-ratio:350/263}
+ .sobre figure img{aspect-ratio:350/466}
+ .traco{max-width:120vw}
+ footer{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="nome">Jamily Paiva</span><span class="local">Juazeiro do Norte, Ceará</span></div>
+<nav aria-label="Menu principal">
+<a href="#projetos">Projetos</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="abertura">
+<img class="traco" src="traco-bulandeira.jpg" alt="" aria-hidden="true">
+<div>
+<h1>Arquitetura para habitar o tempo, o vento e a terra.</h1>
+<p>Jamily Paiva projeta casas e espaços com escuta, terra e clima como ponto de partida.</p>
+<p class="atendimento">Presencial em Juazeiro do Norte e no Cariri. A distância também.</p>
+</div>
+<figure>
+<img src="abertura.jpg" alt="Jamily Paiva caminhando diante de uma casa azul, de camisa amarela">
+<figcaption>Jamily Paiva, Juazeiro do Norte.</figcaption>
+</figure>
+</section>
+
+<section id="projetos">
+<img class="traco" src="traco-jm.jpg" alt="" aria-hidden="true">
+<h2>Projetos</h2>
+<div class="dupla">
+<figure><img src="casa-lameiro.jpg" alt="Casa Lameiro, casa com telhado de madeira e parede azul"><figcaption>Casa Lameiro, Crato.</figcaption></figure>
+<figure><img src="apartamento-fb.jpg" alt="Apartamento FB, área social integrada"><figcaption>Apartamento FB, área social.</figcaption></figure>
+</div>
+<figure class="ampla"><img src="cobertura-rj.jpg" alt="Cobertura RJ, solário com piscina e mesa de jantar"><figcaption>Cobertura RJ, solário.</figcaption></figure>
+<figure class="ampla"><img src="casa-bulandeira.jpg" alt="Casa Bulandeira, fachada de tijolo curvo e madeira"><figcaption>Casa Bulandeira.</figcaption></figure>
+<div class="aurea">
+<figure><img src="casa-ae.jpg" alt="Casa AE, fachada externa"><figcaption>Casa AE, fachada.</figcaption></figure>
+<figure><img src="apartamento-al.jpg" alt="Apartamento AL, suíte do filho em azul"><figcaption>Apartamento AL, suíte do filho.</figcaption></figure>
+</div>
+</section>
+
+<section id="andamento">
+<img class="traco" src="traco-raizes.jpg" alt="" aria-hidden="true">
+<h2>Projeto em andamento</h2>
+<p class="sub">Estúdio Tenório Fotografias, reforma em andamento.</p>
+<div class="aurea" style="margin-top:0">
+<figure><img src="tenorio-convivencia.jpg" alt="Área de convivência com piso de tijolo e escada caracol"><figcaption>Área de convivência e escada caracol.</figcaption></figure>
+<figure><img src="tenorio-cobogo.jpg" alt="Fachada interna com cobogó e árvore"><figcaption>Fachada interna com cobogó.</figcaption></figure>
+</div>
+<div class="dupla" style="margin-top:48px">
+<figure><img src="tenorio-estar.jpg" alt="Área de estar com cadeiras, árvore e plantas"><figcaption>Área de estar e jardim.</figcaption></figure>
+<figure><img src="tenorio-recepcao.jpg" alt="Recepção do estúdio com prateleiras"><figcaption>Recepção do estúdio.</figcaption></figure>
+</div>
+</section>
+
+<section id="sobre">
+<img class="traco traco-igreja" src="traco-igreja.jpg" alt="" aria-hidden="true">
+<img class="traco traco-terracota" src="traco-terracota.jpg" alt="" aria-hidden="true">
+<h2>Sobre</h2>
+<div class="sobre">
+<figure><img src="sobre.jpg" alt="Jamily Paiva diante de uma porta azul, de camisa amarela"></figure>
+<div>
+<h3>Jamily Paiva</h3>
+<p class="cargo">Arquiteta</p>
+<p>O desenho a mão abre o projeto. Ventilação natural, sombra, materiais locais e o modo de habitar o Cariri orientam as escolhas, do primeiro traço ao espaço construído.</p>
+</div>
+</div>
+</section>
+
+<footer id="contato">
+<span>Juazeiro do Norte, Ceará</span>
+<span>Contato indisponível nesta prévia interna.</span>
+</footer>
+</main>
+</body>
+</html>
