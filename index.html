@@ -32,7 +32,7 @@ figcaption{font-size:12px;color:var(--suave);margin-top:8px}
 .abertura figure img{aspect-ratio:790/760;object-position:center 30%}
 h2{font-size:20px;font-weight:500;margin-bottom:40px}
 .sub{color:var(--suave);margin:-28px 0 40px}
-.dupla{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.dupla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .dupla img{aspect-ratio:4/3}
 .ampla{margin-top:48px}
 .ampla img{aspect-ratio:1280/480}
@@ -55,17 +55,17 @@ footer{display:flex;justify-content:space-between;gap:24px;border-top:1px solid 
  header .local{display:block;margin:2px 0 0}
  nav{width:100%;gap:22px;padding-top:10px;border-top:1px solid var(--linha)}
  section{padding:56px 0 10px}
- .abertura,.dupla,.aurea,.sobre{grid-template-columns:1fr;gap:28px}
+ .abertura,.dupla,.aurea,.sobre{grid-template-columns:minmax(0,1fr);gap:28px}
  h1{font-size:40px}
  .abertura figure img{aspect-ratio:350/440}
  .ampla img,.aurea img,.aurea figure:last-child img{aspect-ratio:350/263}
  .sobre figure img{aspect-ratio:350/466}
  .traco{max-width:120vw}
- footer{flex-direction:column;gap:6px}
+ footer{flex-direction:column;gap:6px;padding-bottom:84px}
 }
 
 .a11y-fab{position:fixed;right:18px;bottom:18px;z-index:50;background:#1e1d1b;color:#f1ede4;border:0;border-radius:999px;padding:12px 18px;font:500 13px Inter,sans-serif;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.25)}
-.a11y-panel{position:fixed;right:18px;bottom:76px;z-index:51;width:min(340px,calc(100vw - 36px));background:#fffdf8;color:#1e1d1b;border:1px solid #ddd6c8;border-radius:18px;padding:20px;box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.a11y-panel{position:fixed;right:18px;bottom:76px;z-index:51;width:min(340px,calc(100vw - 36px));max-height:calc(100dvh - 100px);overflow-y:auto;background:#fffdf8;color:#1e1d1b;border:1px solid #ddd6c8;border-radius:18px;padding:20px;box-shadow:0 18px 50px rgba(0,0,0,.25)}
 .a11y-panel h2{font-size:18px;margin:0}
 .a11y-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 .a11y-head button,.a11y-toggle,.a11y-scale button,.a11y-reset,.a11y-libras{font:400 14px Inter,sans-serif;cursor:pointer}
@@ -87,9 +87,13 @@ html.a11y-cvd-deuteranopia main{filter:url(#a11y-filter-deuteranopia)}
 html.a11y-cvd-protanopia main{filter:url(#a11y-filter-protanopia)}
 html.a11y-cvd-tritanopia main{filter:url(#a11y-filter-tritanopia)}
 :focus-visible{outline:3px solid #0060b5;outline-offset:3px}
+html.a11y-dark :focus-visible{outline-color:#6cb4ff}
+.skip-link{position:absolute;left:-9999px;top:12px;z-index:60;background:#1e1d1b;color:#f1ede4;padding:10px 14px;border-radius:8px;text-decoration:none;font:500 13px Inter,sans-serif}
+.skip-link:focus-visible{left:12px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <main>
 <header>
 <div><span class="nome">Jamily Paiva</span><span class="local">Juazeiro do Norte, Ceará</span></div>
@@ -100,7 +104,7 @@ html.a11y-cvd-tritanopia main{filter:url(#a11y-filter-tritanopia)}
 </nav>
 </header>
 
-<section class="abertura">
+<section class="abertura" id="conteudo" tabindex="-1">
 <img class="traco" src="traco-bulandeira.jpg" alt="" aria-hidden="true">
 <div>
 <h1>Arquitetura para habitar o tempo, o vento e a terra.</h1>
@@ -114,40 +118,40 @@ html.a11y-cvd-tritanopia main{filter:url(#a11y-filter-tritanopia)}
 </section>
 
 <section id="projetos">
-<img class="traco" src="traco-jm.jpg" alt="" aria-hidden="true">
+<img class="traco" src="traco-jm.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
 <h2>Projetos</h2>
 <div class="dupla">
-<figure><img src="casa-lameiro.jpg" alt="Casa Lameiro, casa com telhado de madeira e parede azul"><figcaption>Casa Lameiro, Crato.</figcaption></figure>
-<figure><img src="apartamento-fb.jpg" alt="Apartamento FB, área social integrada"><figcaption>Apartamento FB, área social.</figcaption></figure>
+<figure><img src="casa-lameiro.jpg" alt="Casa Lameiro, casa com telhado de madeira e parede azul" loading="lazy" decoding="async"><figcaption>Casa Lameiro, Crato.</figcaption></figure>
+<figure><img src="apartamento-fb.jpg" alt="Apartamento FB, área social integrada" loading="lazy" decoding="async"><figcaption>Apartamento FB, área social.</figcaption></figure>
 </div>
-<figure class="ampla"><img src="cobertura-rj.jpg" alt="Cobertura RJ, solário com piscina e mesa de jantar"><figcaption>Cobertura RJ, solário.</figcaption></figure>
-<figure class="ampla"><img src="casa-bulandeira.jpg" alt="Casa Bulandeira, fachada de tijolo curvo e madeira"><figcaption>Casa Bulandeira.</figcaption></figure>
+<figure class="ampla"><img src="cobertura-rj.jpg" alt="Cobertura RJ, solário com piscina e mesa de jantar" loading="lazy" decoding="async"><figcaption>Cobertura RJ, solário.</figcaption></figure>
+<figure class="ampla"><img src="casa-bulandeira.jpg" alt="Casa Bulandeira, fachada de tijolo curvo e madeira" loading="lazy" decoding="async"><figcaption>Casa Bulandeira.</figcaption></figure>
 <div class="aurea">
-<figure><img src="casa-ae.jpg" alt="Casa AE, fachada externa"><figcaption>Casa AE, fachada.</figcaption></figure>
-<figure><img src="apartamento-al.jpg" alt="Apartamento AL, suíte do filho em azul"><figcaption>Apartamento AL, suíte do filho.</figcaption></figure>
+<figure><img src="casa-ae.jpg" alt="Casa AE, fachada externa" loading="lazy" decoding="async"><figcaption>Casa AE, fachada.</figcaption></figure>
+<figure><img src="apartamento-al.jpg" alt="Apartamento AL, suíte do filho em azul" loading="lazy" decoding="async"><figcaption>Apartamento AL, suíte do filho.</figcaption></figure>
 </div>
 </section>
 
 <section id="andamento">
-<img class="traco" src="traco-raizes.jpg" alt="" aria-hidden="true">
+<img class="traco" src="traco-raizes.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
 <h2>Projeto em andamento</h2>
 <p class="sub">Estúdio Tenório Fotografias, reforma em andamento.</p>
 <div class="aurea" style="margin-top:0">
-<figure><img src="tenorio-convivencia.jpg" alt="Área de convivência com piso de tijolo e escada caracol"><figcaption>Área de convivência e escada caracol.</figcaption></figure>
-<figure><img src="tenorio-cobogo.jpg" alt="Fachada interna com cobogó e árvore"><figcaption>Fachada interna com cobogó.</figcaption></figure>
+<figure><img src="tenorio-convivencia.jpg" alt="Área de convivência com piso de tijolo e escada caracol" loading="lazy" decoding="async"><figcaption>Área de convivência e escada caracol.</figcaption></figure>
+<figure><img src="tenorio-cobogo.jpg" alt="Fachada interna com cobogó e árvore" loading="lazy" decoding="async"><figcaption>Fachada interna com cobogó.</figcaption></figure>
 </div>
 <div class="dupla" style="margin-top:48px">
-<figure><img src="tenorio-estar.jpg" alt="Área de estar com cadeiras, árvore e plantas"><figcaption>Área de estar e jardim.</figcaption></figure>
-<figure><img src="tenorio-recepcao.jpg" alt="Recepção do estúdio com prateleiras"><figcaption>Recepção do estúdio.</figcaption></figure>
+<figure><img src="tenorio-estar.jpg" alt="Área de estar com cadeiras, árvore e plantas" loading="lazy" decoding="async"><figcaption>Área de estar e jardim.</figcaption></figure>
+<figure><img src="tenorio-recepcao.jpg" alt="Recepção do estúdio com prateleiras" loading="lazy" decoding="async"><figcaption>Recepção do estúdio.</figcaption></figure>
 </div>
 </section>
 
 <section id="sobre">
-<img class="traco traco-igreja" src="traco-igreja.jpg" alt="" aria-hidden="true">
-<img class="traco traco-terracota" src="traco-terracota.jpg" alt="" aria-hidden="true">
+<img class="traco traco-igreja" src="traco-igreja.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+<img class="traco traco-terracota" src="traco-terracota.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
 <h2>Sobre</h2>
 <div class="sobre">
-<figure><img src="sobre.jpg" alt="Jamily Paiva diante de uma porta azul, de camisa amarela"></figure>
+<figure><img src="sobre.jpg" alt="Jamily Paiva diante de uma porta azul, de camisa amarela" loading="lazy" decoding="async"></figure>
 <div>
 <h3>Jamily Paiva</h3>
 <p class="cargo">Arquiteta</p>
@@ -192,7 +196,7 @@ var vw=el('div');vw.setAttribute('vw','');vw.className='enabled';var ab=el('div'
 var sc=document.createElement('script');sc.src='https://vlibras.gov.br/app/vlibras-plugin.js';sc.async=true;sc.onload=function(){try{new window.VLibras.Widget('https://vlibras.gov.br/app');libState='ready';status.textContent='VLibras ativado. Use o botão flutuante de Libras na tela.'}catch(e){libState='error';lib.disabled=false;status.textContent='Não foi possível iniciar o VLibras neste ambiente.'}};sc.onerror=function(){libState='error';lib.disabled=false;status.textContent='VLibras indisponível neste momento.'};document.body.appendChild(sc)};
 panel.appendChild(lib);
 var reset=el('button','a11y-reset','Restaurar padrões');reset.type='button';reset.onclick=function(){prefs=Object.assign({},D);save();apply();Object.keys(toggles).forEach(function(k){toggles[k].b.setAttribute('aria-pressed','false');toggles[k].st.textContent='Off'});scales.forEach(function(x){x.b.setAttribute('aria-pressed',x.v===100)});sel.value='none';status.textContent='Padrões de acessibilidade restaurados.'};panel.appendChild(reset);panel.appendChild(status);document.body.appendChild(panel);
-function setOpen(o){panel.hidden=!o;btn.setAttribute('aria-expanded',o);if(o)close.focus();else btn.focus()}
+function setOpen(o){panel.hidden=!o;btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Fechar painel de acessibilidade':'Abrir painel de acessibilidade');if(o)close.focus();else btn.focus()}
 btn.onclick=function(){setOpen(panel.hidden)};close.onclick=function(){setOpen(false)};
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)setOpen(false)});
 })();
